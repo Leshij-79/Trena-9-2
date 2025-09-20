@@ -1,5 +1,6 @@
 import re
 
+
 def name_clear(file_name: str) -> list:
     with open(file_name, "r", encoding="utf-8") as file:
         name_list = file.readlines()

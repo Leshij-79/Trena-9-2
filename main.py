@@ -1,4 +1,4 @@
-from src.module import name_clear, list_russian_name, list_english_name
+from src.module import list_english_name, list_russian_name, name_clear
 
 list_name = name_clear("./data/names.txt")
 print(list_name)
