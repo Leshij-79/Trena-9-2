@@ -1,9 +1,9 @@
 # https://github.com/github/gitignore/blob/main/Python.gitignore
 
 # Моё добавление
-*.toml
+#*.toml
 tests/
-*__init__.py
+#*__init__.py
 .flake8
 
 # Byte-compiled / optimized / DLL files
